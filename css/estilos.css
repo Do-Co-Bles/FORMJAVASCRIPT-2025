@@ -128,10 +128,16 @@ button:hover {
     width: 20px;
     height: 20px;
 }
+.contenedor-atras {
+    display: flex;
+    justify-content: flex-start; /* alineado a la izquierda */
+    padding: 15px 20px 0 20px;  /* espacio superior e izquierdo */
+}
+
 .btn-atras {
-    position: fixed;
-    top: 20px;
-    left: 20px;
+    position: absolute;
+    top: 55px;
+    left: 10px;
     background-color: #333;
     border-radius: 50%;
     width: 50px;
